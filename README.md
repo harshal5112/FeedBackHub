@@ -28,20 +28,13 @@ The long-term vision is to make feedback collection even faster through QR codes
 
 ## Application Preview
 
-<!-- Add your actual application screenshots in the assets/screenshots folder -->
-
 <p align="center">
-  <img src="assets/screenshots/feedback-form.png" alt="FeedbackHub Customer Feedback Form" width="85%"/>
+  <img width="1412" height="866" alt="Screenshot 2026-12-22 020057" src="https://github.com/user-attachments/assets/9b3fd954-c782-4269-9269-2e65f1fdda96" />
   <br/>
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/owner-login.png" alt="FeedbackHub Owner Login" width="85%"/>
-  <br/>
-</p>
-
-<p align="center">
-  <img src="assets/screenshots/dashboard.png" alt="FeedbackHub Owner Dashboard" width="85%"/>
+  <img width="1407" height="830" alt="Screenshot 2026-12-22 020802" src="https://github.com/user-attachments/assets/9c30253b-5f0e-4bb4-bb4b-401ebe893c38" />
   <br/>
 </p>
 
@@ -382,7 +375,7 @@ Details of actual activities, prompts, verification, and outcomes are documented
 
 **Harshal Rasoda**
 
-- GitHub: [harshal511](https://github.com/harshal511)
+- GitHub: [harshal5112](https://github.com/harshal5112)
 - LinkedIn: [Harshal Rasoda](https://www.linkedin.com/in/harshal-rasoda-8ba7552a9/)
 
 ---
